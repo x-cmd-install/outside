@@ -1,10 +1,22 @@
+- repo: aur
+  srcname: outside-bin
+  binname: outside-bin
+  visiblename: outside-bin
+  version: 0.5.0
+  origversion: 0.5.0-1
+  status: newest
+  summary: Multi-purpose terminal weather client
+  maintainers:
+    - ahp@aur
+  licenses:
+    - AGPL-3.0-only
 - repo: freebsd
   srcname: misc/outside
   binname: outside
   visiblename: misc/outside
   version: 0.5.0
   origversion: 0.5.0_12
-  status: unique
+  status: newest
   summary: Multi-purpose weather client for your terminal
   maintainers:
     - olgeni@freebsd.org

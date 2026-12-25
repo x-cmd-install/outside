@@ -1,3 +1,15 @@
+- repo: vaur
+  srcname: outside-bin
+  binname: outside-bin
+  visiblename: outside-bin
+  version: 0.5.0
+  origversion: 0.5.0-1
+  status: newest
+  summary: Multi-purpose terminal weather client
+  maintainers:
+    - ahp@aur
+  licenses:
+    - AGPL-3.0-only
 - repo: aur
   srcname: outside-bin
   binname: outside-bin
@@ -22,15 +34,3 @@
     - olgeni@freebsd.org
   categories:
     - misc
-- repo: vaur
-  srcname: outside-bin
-  binname: outside-bin
-  visiblename: outside-bin
-  version: 0.5.0
-  origversion: 0.5.0-1
-  status: newest
-  summary: Multi-purpose terminal weather client
-  maintainers:
-    - ahp@aur
-  licenses:
-    - AGPL-3.0-only
